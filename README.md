@@ -1,0 +1,1 @@
+# Sejam bem-vindos ao repositorio do meu trailhead! No momento, estou treinando uns conceitos e devo atualizar mais esse repositorio
